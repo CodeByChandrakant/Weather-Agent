@@ -1,55 +1,73 @@
-# Weather-Agent
-A Python AI agent that provides weather information.
-# Weather AI Agent 🌦️
+# Weather Agent 🌦️
 
-A Python-based AI agent that uses LLM tool calling to fetch real-time weather information for a given city.
+A Python AI agent that uses Groq LLM tool calling to fetch real-time weather information.
 
 ## Features
-- Understands natural language queries.
+
+- Understands natural-language weather queries.
 - Uses LLM tool calling to decide when to fetch weather.
-- Retrieves weather information using the weather API.
-- Returns weather results through conversational responses.
+- Fetches weather information through an external weather API.
+- Responds conversationally.
 
 ## Tech Stack
+
 - Python
 - Groq API
 - LLM Function Calling
-- Weather API
 - Requests
 - JSON
 
+## Project Structure
+
+```text
+Weather-Agent/
+├── weather_agent.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
 ## Setup
 
-1. Clone the repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
+### 1. Clone the repository
 
-2. Navigate into the project:
-   ```bash
-   cd weather-agent
-   ```
+```bash
+git clone https://github.com/CodeByChandrakant/Weather-Agent.git
+cd Weather-Agent
+```
 
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 2. Create a virtual environment
 
-4. Create a `.env` file and add your Groq API key:
-   ```env
-   api_key=YOUR_GROQ_API_KEY
-   ```
+```bash
+python -m venv venv
+```
 
-5. Run the agent:
-   ```bash
-   python main.py
-   ```
+Activate it on Windows:
 
-## Example
+```bash
+venv\Scripts\activate
+```
 
-**User:** What's the weather in Delhi?
+### 3. Install dependencies
 
-**Agent:** Fetches weather information and responds with the result.
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure your API key
+
+Create a `.env` file in the project folder:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+```
+
+### 5. Run the agent
+
+```bash
+python weather_agent.py
+```
 
 ## Author
-CodeByChandrakant
+
+[CodeByChandrakant](https://github.com/CodeByChandrakant)
